@@ -7,10 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		14E0014F280472CB0069C36F /* BanubaARCloudSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 707A8B2D26B039FD004C9CAD /* BanubaARCloudSDK.xcframework */; };
-		14E00150280472CB0069C36F /* BanubaARCloudSDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 707A8B2D26B039FD004C9CAD /* BanubaARCloudSDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		14E00152280472CF0069C36F /* BanubaUtilities.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 707A8B2B26B039F6004C9CAD /* BanubaUtilities.xcframework */; };
-		14E00153280472CF0069C36F /* BanubaUtilities.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 707A8B2B26B039F6004C9CAD /* BanubaUtilities.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		36452386478154E1146BA7DD /* Pods_arcloud_ios_swift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A813E6DB3A0789059326AE37 /* Pods_arcloud_ios_swift.framework */; };
 		66A8350938A54D63A54EDA61 /* Pods_arcloud_ios_swiftUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 78CFB713A474661D6E525C7B /* Pods_arcloud_ios_swiftUITests.framework */; };
 		707A8AE026B037A9004C9CAD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 707A8ADF26B037A9004C9CAD /* AppDelegate.swift */; };
@@ -56,8 +52,6 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				14E00150280472CB0069C36F /* BanubaARCloudSDK.xcframework in Embed Frameworks */,
-				14E00153280472CF0069C36F /* BanubaUtilities.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -79,10 +73,7 @@
 		707A8B1526B038C3004C9CAD /* ARCloudManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARCloudManager.swift; sourceTree = "<group>"; };
 		707A8B1726B038D0004C9CAD /* ARCloudViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARCloudViewController.swift; sourceTree = "<group>"; };
 		707A8B1B26B038E5004C9CAD /* EffectCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectCollectionViewCell.swift; sourceTree = "<group>"; };
-		707A8B1E26B039E4004C9CAD /* BanubaEffectPlayer.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = BanubaEffectPlayer.xcframework; sourceTree = "<group>"; };
 		707A8B2026B039EA004C9CAD /* BanubaSdk.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = BanubaSdk.xcodeproj; sourceTree = "<group>"; };
-		707A8B2B26B039F6004C9CAD /* BanubaUtilities.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = BanubaUtilities.xcframework; sourceTree = "<group>"; };
-		707A8B2D26B039FD004C9CAD /* BanubaARCloudSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = BanubaARCloudSDK.xcframework; sourceTree = "<group>"; };
 		707A8B3B26B03BDA004C9CAD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		707C7FB9273D41AD0079516D /* effects */ = {isa = PBXFileReference; lastKnownFileType = folder; path = effects; sourceTree = "<group>"; };
 		78CFB713A474661D6E525C7B /* Pods_arcloud_ios_swiftUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_arcloud_ios_swiftUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -97,9 +88,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				14E0014F280472CB0069C36F /* BanubaARCloudSDK.xcframework in Frameworks */,
 				36452386478154E1146BA7DD /* Pods_arcloud_ios_swift.framework in Frameworks */,
-				14E00152280472CF0069C36F /* BanubaUtilities.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -180,9 +169,6 @@
 			isa = PBXGroup;
 			children = (
 				707A8B2026B039EA004C9CAD /* BanubaSdk.xcodeproj */,
-				707A8B2D26B039FD004C9CAD /* BanubaARCloudSDK.xcframework */,
-				707A8B1E26B039E4004C9CAD /* BanubaEffectPlayer.xcframework */,
-				707A8B2B26B039F6004C9CAD /* BanubaUtilities.xcframework */,
 				A813E6DB3A0789059326AE37 /* Pods_arcloud_ios_swift.framework */,
 				78CFB713A474661D6E525C7B /* Pods_arcloud_ios_swiftUITests.framework */,
 			);
@@ -532,7 +518,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -547,7 +532,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -598,7 +583,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -607,7 +591,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -627,7 +611,7 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "arcloud-ios-swift/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -649,7 +633,7 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "arcloud-ios-swift/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -670,7 +654,7 @@
 				DEVELOPMENT_TEAM = NEWUB88C7M;
 				ENABLE_BITCODE = YES;
 				INFOPLIST_FILE = "arcloud-ios-swiftTests/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -693,7 +677,7 @@
 				DEVELOPMENT_TEAM = NEWUB88C7M;
 				ENABLE_BITCODE = YES;
 				INFOPLIST_FILE = "arcloud-ios-swiftTests/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
